@@ -1,8 +1,8 @@
 
 # Crypto
-The `crypto` module is what allows you to fetch live data about a stock.
+The `crypto` module is what allows you to fetch live data about a cryptocurrency.
 
-To operate `present` simply import it:
+To operate `crypto` simply import it:
 `from StockStalker.crypto import getCrypto`
 
  `getCrypto(ticker, format="Dict")`
