@@ -15,15 +15,17 @@ Stalker(self, target=, duration=, verbose=, name=, long_poll_delay=30, save=True
 -  `target` is the ticker you want to track (crypto sooon)
 - `duration` is the number of days you want to track the `target`
 - `verbose` - set `True` if you want logging
-- `name` - *optional* but highly reccomended, the identification used in saves and logging
+- `name` - *optional* but highly recommended, the identification used in saves and logging
 - `long_poll_delay` - how long you want it to check if the market is open for that day (just leave it at 30)
-- `save` choose to save or not (highly reccomended)
+- `save` choose to save or not (highly recommended)
 - `save_location` path to directory at which you want to save (ignore if your not saving)
 - `dailyCallback` set to a `StalkerCallback` object, a function you want the program to call everyday
 - `doneCallback`same as `dailyCallback` but runs after the program is finished
 
 Once you created a `Stalker` object,
- you can run it with `run()`, this is asynchronus, so it doesnt wait for anything
+you can run it with `run()`, this is asynchronus, so it doesnt wait for anything
+
+If you want to wait until the thread is done, use `wait()`
 
 If you want to forcefully stop the Object, use `kill()`, it tries to kill the program whenever it can, there may be a delay
 
