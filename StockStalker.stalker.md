@@ -48,3 +48,4 @@ def Foo():
 	
 StalkerCallback(self, function=Foo):
 ```
+👌 
